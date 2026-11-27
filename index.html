@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAVIYS SRI | Technical Support Engineer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1000px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .content { flex: 1; min-width: 280px; }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 20px;
+      background: rgba(99, 102, 241, 0.15);
+      color: #a5b4fc;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .role {
+      font-size: 1.2rem;
+      color: #818cf8;
+      font-weight: 600;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .bio {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #94a3b8;
+      margin-bottom: 30px;
+      max-width: 480px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+
+    .skills span {
+      padding: 8px 14px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-right: 12px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      background: #6366f1;
+      color: #fff;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .contact a:hover {
+      background: #4f46e5;
+      transform: translateY(-2px);
+    }
+
+    .contact a.outline {
+      background: transparent;
+      border: 1px solid #6366f1;
+      color: #a5b4fc;
+    }
+
+    .contact a.outline:hover { background: rgba(99, 102, 241, 0.15); }
+
+    .illustration {
+      flex: 0 0 340px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Animations */
+    .girl { animation: bob 3s ease-in-out infinite; }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .hair { animation: sway 3s ease-in-out infinite; transform-origin: 50% 0; }
+    @keyframes sway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(2deg); }
+    }
+
+    .wave { animation: wave 1.6s ease-in-out infinite; transform-origin: 170px 230px; }
+    @keyframes wave {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-18deg); }
+    }
+
+    .eye { animation: blink 4s infinite; transform-origin: center; }
+    @keyframes blink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.1); }
+    }
+
+    .screen-glow { animation: glow 2s ease-in-out infinite; }
+    @keyframes glow {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 0.9; }
+    }
+
+    @media (max-width: 768px) {
+      .container { flex-direction: column-reverse; text-align: center; }
+      .bio { margin: 0 auto 30px; }
+      .skills { justify-content: center; }
+      .contact a { margin: 6px; }
+      h1 { font-size: 2.3rem; }
+      .illustration { flex: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="content">
+      <span class="tag">Available for opportunities</span>
+      <h1>KAVIYS SRI</h1>
+      <p class="role">TECHNICAL SUPPORT ENGINEER</p>
+      <p class="bio">
+        I help users get unstuck. I troubleshoot application and access issues,
+        manage incidents from first report to closure, and keep people informed
+        at every step. Always looking to grow in an enterprise support role.
+      </p>
+
+      <div class="skills">
+        <span>Troubleshooting</span>
+        <span>Incident Management</span>
+        <span>Active Directory</span>
+        <span>Windows</span>
+        <span>Networking</span>
+        <span>REST APIs</span>
+      </div>
+
+      <div class="contact">
+        <a href="mailto:srikaviya142@gmail.com">Email Me</a>
+        <a href="tel:+919344554207" class="outline">Call Me</a>
+      </div>
+    </div>
+
+    <div class="illustration">
+      <svg class="girl" width="300" height="340" viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg">
+        <!-- Desk glow -->
+        <ellipse cx="150" cy="320" rx="120" ry="12" fill="#6366f1" opacity="0.25"/>
+
+        <!-- Back hair -->
+        <path class="hair" d="M95 120 Q80 190 90 240 L210 240 Q220 190 205 120 Q150 80 95 120 Z" fill="#1e1b4b"/>
+
+        <!-- Body / top -->
+        <path d="M105 210 Q150 190 195 210 L205 300 L95 300 Z" fill="#6366f1"/>
+
+        <!-- Neck -->
+        <rect x="136" y="180" width="28" height="30" rx="8" fill="#f5d0b5"/>
+
+        <!-- Head -->
+        <ellipse cx="150" cy="140" rx="48" ry="52" fill="#f5d0b5"/>
+
+        <!-- Front hair -->
+        <path d="M100 128 Q105 80 150 82 Q198 84 200 128 Q185 108 150 110 Q118 108 100 128 Z" fill="#1e1b4b"/>
+        <path d="M100 128 Q96 150 104 170 Q112 130 120 118 Z" fill="#1e1b4b"/>
+        <path d="M200 128 Q204 150 196 170 Q188 130 180 118 Z" fill="#1e1b4b"/>
+
+        <!-- Eyes -->
+        <ellipse class="eye" cx="133" cy="142" rx="5" ry="6" fill="#1e293b"/>
+        <ellipse class="eye" cx="167" cy="142" rx="5" ry="6" fill="#1e293b"/>
+
+        <!-- Smile -->
+        <path d="M137 160 Q150 170 163 160" stroke="#b45309" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+        <!-- Cheeks -->
+        <circle cx="122" cy="158" r="6" fill="#fca5a5" opacity="0.6"/>
+        <circle cx="178" cy="158" r="6" fill="#fca5a5" opacity="0.6"/>
+
+        <!-- Desk -->
+        <rect x="40" y="290" width="220" height="12" rx="6" fill="#334155"/>
+
+        <!-- Laptop -->
+        <rect x="95" y="250" width="110" height="42" rx="4" fill="#475569"/>
+        <rect class="screen-glow" x="102" y="256" width="96" height="30" rx="2" fill="#38bdf8"/>
+
+        <!-- Waving arm -->
+        <g class="wave">
+          <path d="M195 220 Q230 200 225 160" stroke="#6366f1" stroke-width="18" fill="none" stroke-linecap="round"/>
+          <circle cx="225" cy="150" r="10" fill="#f5d0b5"/>
+        </g>
+
+        <!-- Other arm resting on desk -->
+        <path d="M105 220 Q90 260 115 285" stroke="#6366f1" stroke-width="18" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+  </div>
+
+</body>
+</html>
